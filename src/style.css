@@ -6,10 +6,22 @@
 
 img {
   width: 100%;
+
+  display: flex;
+  display: grid;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px 20px;
+  flex: 1
 }
 
 ul {
   list-style: none;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px 40px;
 }
 
 body {
@@ -21,20 +33,36 @@ body {
 header {
   padding-bottom: 20px;
   border-bottom: 1px solid #d1d1d1;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
 }
 
-nav > a {
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav>a {
   font-size: 1.3rem;
   text-decoration: none;
   color: #333;
   font-weight: bold;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px 20xp;
+
 }
 
-nav > a:hover {
+nav>a:hover {
   text-decoration: underline;
 }
 
-header > input {
+header>input {
   padding: 10px 20px;
 }
 
@@ -46,3 +74,97 @@ footer {
 /* ================================ */
 /* Add your CSS below this line */
 /* ================================ */
+
+h1 {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+p {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 5px;
+}
+
+figcaption {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+
+section {
+  display: flex;
+  gap: 40px;
+}
+
+aside {
+  display: none;
+
+}
+
+.point:hover {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.picture {
+  /* Add Grid Props*/
+  display: grid;
+  grid-template-columns: 1fr
+}
+
+div {
+  border-radius: 9px;
+  padding: 0.5rem;
+}
+
+.grid-item {
+  border-radius: 20px 20px;
+  padding: 20px;
+}
+
+@media (min-width: 768px) {
+  .picture {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+figure:hover {
+  box-shadow: 5px 5px 5px 5px slategray;
+  background-color: white;
+  border-radius: 20px;
+  transform: scale(1.2)
+}
+
+@media (min-width: 992px) {
+  .picture {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .picture {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  aside {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
